@@ -1,4 +1,3 @@
-https://github.com/ProgrammerSoules/CIS319_Team5/wiki/music.java/_edit#
 public static final AudioClip HARD = Applet.newAudioClip(music.class.getResource("hard.wav"));
 public static final AudioClip GAMEOVER = Applet.newAudioClip(music.class.getResource("gameover.wav"));
 public static final AudioClip MENU = Applet.newAudioClip(music.class.getResource("menu.wav"));
