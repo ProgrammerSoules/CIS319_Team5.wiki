@@ -1,3 +1,4 @@
+```java
 package LangTrivia;
 
 import java.awt.BorderLayout;
@@ -127,3 +128,4 @@ public class Menu extends JPanel implements ActionListener, KeyListener { // ext
 	}*/
 	
 }
+```
