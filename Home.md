@@ -9,3 +9,5 @@ Colin - You can try to implement the music according to the bracketed code
 
 We have a working application but it still needs functionality as well as fine-tuning.
 (note: I didn't upload the images folder so it might look a little wonky)
+
+ALSO - I'm staying after till prob like 4-5 on Tuesday to finish everything up. I have a meeting at 1 till 1:30 for externship
