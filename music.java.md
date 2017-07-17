@@ -1,8 +1,14 @@
 ```java
+package game;
+import java.applet.Applet;
+import java.applet.AudioClip;
+public class music {
+String difficulty;
+public static final AudioClip EASY = Applet.newAudioClip(music.class.getResource("easy.wav"));
+public static final AudioClip NORMAL = Applet.newAudioClip(music.class.getResource("normal.wav"));
 public static final AudioClip HARD = Applet.newAudioClip(music.class.getResource("hard.wav"));
 public static final AudioClip GAMEOVER = Applet.newAudioClip(music.class.getResource("gameover.wav"));
 public static final AudioClip MENU = Applet.newAudioClip(music.class.getResource("menu.wav"));
-
 public void music(String difficulty){
 	this.difficulty = difficulty;
 }
