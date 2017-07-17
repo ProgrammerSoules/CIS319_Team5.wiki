@@ -1,6 +1,8 @@
+```java
 public static final AudioClip HARD = Applet.newAudioClip(music.class.getResource("hard.wav"));
 public static final AudioClip GAMEOVER = Applet.newAudioClip(music.class.getResource("gameover.wav"));
 public static final AudioClip MENU = Applet.newAudioClip(music.class.getResource("menu.wav"));
+
 public void music(String difficulty){
 	this.difficulty = difficulty;
 }
@@ -32,3 +34,4 @@ public void playMenu(){ //play the menu theme
 	music.MENU.loop();
 }
 }
+```
