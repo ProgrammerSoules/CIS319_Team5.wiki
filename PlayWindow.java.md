@@ -1,3 +1,4 @@
+```java
 package LangTrivia;
 
 import java.awt.BorderLayout;
@@ -116,3 +117,4 @@ public class PlayWindow extends JPanel implements ActionListener, KeyListener {
 	}
 
 }
+```
