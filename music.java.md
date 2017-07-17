@@ -1,5 +1,5 @@
 ```java
-package game;
+package LangTrivia;
 import java.applet.Applet;
 import java.applet.AudioClip;
 public class music {
