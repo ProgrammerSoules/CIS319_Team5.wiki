@@ -1,3 +1,4 @@
+```java
 package LangTrivia;
 
 import java.awt.Graphics;
@@ -53,3 +54,4 @@ public class OpeningWindow extends JPanel{
 	}
 
 }
+```
