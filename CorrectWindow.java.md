@@ -1,3 +1,4 @@
+```java
 package LangTrivia;
 
 import java.awt.BorderLayout;
@@ -48,3 +49,4 @@ public class CorrectWindow extends JPanel implements ActionListener { // Opens a
 	
 	
 }
+```
