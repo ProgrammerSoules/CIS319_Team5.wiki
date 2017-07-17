@@ -1,3 +1,4 @@
+```java
 package LangTrivia;
 
 import LangTrivia.OpeningWindow;
@@ -32,4 +33,4 @@ public class MainOfGame {
 		MainOfGame.questionCounter = questionCounter;
 	}
 }
-
+```
